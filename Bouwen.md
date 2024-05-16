@@ -1,10 +1,10 @@
-### Mijn eigen branch
+## Mijn eigen branch
 
 Om te werken in branches heeft Koen mij uitgenodigd om deel te nemen aan zijn repository. Hier kunnen we branches aanmaken. We hebben naast de main branch allemaal een persoonlijke aangemaakt waar we aan onze eigen taken werken. Om te kunnen mergen moeten we aan Koen een pull request vragen. Dit request laat een vergelijking zien van de code en kijkt of het niks zal breken. Ook moet je hierbij duidelijk uitleggen en laten zien wat je hebt gedaan. Koen kan hierna het request goedkeuren en zullen de branches mergen.
 
 ![image](https://github.com/Ryank2004/pleasurable-ui/assets/25478764/b252b7c5-8552-495d-810f-e6872d5ac80e)
 
-### Code afspraken
+## Code afspraken
 
 ### Goed gebruik van spaties en witte regels voor overzicht
  
