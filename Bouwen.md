@@ -94,3 +94,7 @@ Om te werken in branches heeft Koen mij uitgenodigd om deel te nemen aan zijn re
 .item-ding
 // etc.
 ```
+
+## Formulier datum fix
+
+Als een gebruiker het formulier wilt invullen om een nieuw initiatief aan te melden moet hij/zij een start en eind datum invullen. Hiervoor heeft Eva gewoon de standaard datumpicker gebruikt die je krijgt bij ```type: date```
