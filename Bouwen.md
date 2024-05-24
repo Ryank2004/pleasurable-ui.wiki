@@ -136,3 +136,35 @@ window.onload = function() {
 };
 
 ```
+
+**Wat heb ik gedaan?**
+
+Als er geen image in Directus staat bij een initiatief, dan staat er niks. Hier hoort dan een algemene foto te staan. Zo weet de gebruiker dat hier normaal een foto staat. Ik heb dit opgelost door:
+
+Ik heb een nieuwe image toegevoegd in de public folder bij assets. 
+
+Dit is de oude code: 
+```Html 
+<img src="https://fdnd-agency.directus.app/assets/<%= service.image %>"/>
+ ```
+
+Dit is hoe ik het heb herschreven met de nieuwe image:
+
+```html
+<img loading="lazy" src="<%= service.image ? 'https://fdnd-agency.directus.app/assets/' + service.image : '/assets/360_F_248426448_NVKLywWqArG2ADUxDq6QprtIzsF82dMF.jpg' %>" alt="Image">
+```
+
+Dit heb ik vervolgens overal herhaald waar het nodig was.
+
+**Andere kleine aanpassing**
+
+De initiatieven op de overzicht pagina hadden geen hover. Het is wel fijn voor (oudere) gebruikers om te zien wanneer er ergens op geklikt kan worden. Hiervoor heb ik een hover animatie toegevoegd.
+
+```css
+
+  transition: transform 0.15s ease-in-out;
+}
+
+.overzicht__service:hover {
+  transform: scale(1.05);
+```
