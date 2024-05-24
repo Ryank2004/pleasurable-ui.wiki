@@ -137,6 +137,8 @@ window.onload = function() {
 
 ```
 
+## Image placeholder en hover op items
+
 **Wat heb ik gedaan?**
 
 Als er geen image in Directus staat bij een initiatief, dan staat er niks. Hier hoort dan een algemene foto te staan. Zo weet de gebruiker dat hier normaal een foto staat. Ik heb dit opgelost door:
