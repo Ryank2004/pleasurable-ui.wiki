@@ -13,4 +13,4 @@ We hebben uitleg gekregen van het maken van branches en mergen. Vandaag gaan we 
 
 ### 17/05/2024
 
-
+Vandaag heb ik mijn eerste Pull Request gemaakt. 
