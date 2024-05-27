@@ -2,7 +2,8 @@
 
 Maandag is het team bijeen gekomen om deze sprint te bespreken. Ik was hier zelf niet bij, dus zal woensdag nog even moeten vragen of ik iets gemist heb. Van de foto zie ik in ieder geval dat de sitemap zo goed als ondervanderd is, wat goed is. Ook zijn er wat andere opties bij verzonnen voor het maken van een like, zoals een duimpje of upvote/downvote.... just like reddit! :p
 
-image
+![330185148-1672f071-1b6a-474c-b40f-6eb27050c899](https://github.com/Ryank2004/pleasurable-ui/assets/25478764/c3e848ea-6c1c-4281-bc80-2493eb314337)
+
 
 ## 📅 15-05-2024 | Code afspraken
 
