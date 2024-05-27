@@ -14,3 +14,7 @@ We hebben uitleg gekregen van het maken van branches en mergen. Vandaag gaan we 
 ### 17/05/2024
 
 Vandaag heb ik mijn eerste Pull Request gemaakt. 
+
+### 27/05/2024
+
+Ik heb eindelijk mijn zoekfunctie PE gemaakt. Hij werkt volledig en ziet er goed uit. Whooo!
