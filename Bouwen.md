@@ -82,5 +82,18 @@ De initiatieven op de overzicht pagina hadden geen hover. Het is wel fijn voor (
 
 ## 📅22/05/2024 Zoekfunctie bouwen
 
+Ik heb een zoekfunctie gemaakt die zowel server-side als client-side werkt. Dit is hoe de search-bar eruit ziet op de website. Hij zoekt door de titels van de opgeslagen initiatieven in Directus.
+
+<img width="600" alt="Screenshot 2024-05-31 at 10 31 33" src="https://github.com/Ryank2004/pleasurable-ui/assets/25478764/a5c98393-26aa-44d1-8ff3-051c04b094c4">
+
+Als je iets opzoekt komt het boven het overzicht van de initiatieven te staan. Hier zoek ik op alle titels die "en" bevatten.
+Het ziet er dan zo uit:
+
+<img width="600" alt="Screenshot 2024-05-31 at 10 33 09" src="https://github.com/Ryank2004/pleasurable-ui/assets/25478764/bf410c7d-b341-45d3-8b28-9950aa3f7437">
+
+### Hoe heb ik dit gemaakt?
+
+Ik heb als eerst een partial gemaakt 
+
 
 
